@@ -314,10 +314,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/gorurhaat.com.ico",
     "slug": "gorurhaat",
     "status": "down",
-    "uptime": "81.07%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.77%",
+    "uptime": "81.06%",
+    "uptimeDay": "89.48%",
+    "uptimeWeek": "98.50%",
+    "uptimeMonth": "99.42%",
     "uptimeYear": "63.76%",
     "time": 986,
     "timeDay": 751,
@@ -479,7 +479,7 @@
       "2026-10-24": 136,
       "2026-11-03": 299,
       "2026-11-22": 102,
-      "2026-12-15": 1
+      "2026-12-15": 151
     }
   }
 ]
