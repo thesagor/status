@@ -313,17 +313,17 @@
     "url": "https://gorurhaat.com",
     "icon": "https://icons.duckduckgo.com/ip3/gorurhaat.com.ico",
     "slug": "gorurhaat",
-    "status": "down",
-    "uptime": "81.06%",
-    "uptimeDay": "89.48%",
-    "uptimeWeek": "98.50%",
-    "uptimeMonth": "99.42%",
+    "status": "up",
+    "uptime": "81.05%",
+    "uptimeDay": "75.58%",
+    "uptimeWeek": "96.51%",
+    "uptimeMonth": "98.96%",
     "uptimeYear": "63.76%",
     "time": 986,
-    "timeDay": 751,
-    "timeWeek": 537,
-    "timeMonth": 638,
-    "timeYear": 743,
+    "timeDay": 530,
+    "timeWeek": 508,
+    "timeMonth": 628,
+    "timeYear": 742,
     "dailyMinutesDown": {
       "2026-04-23": 55,
       "2026-04-22": 1440,
@@ -479,7 +479,7 @@
       "2026-10-24": 136,
       "2026-11-03": 299,
       "2026-11-22": 102,
-      "2026-12-15": 151
+      "2026-12-15": 352
     }
   }
 ]
