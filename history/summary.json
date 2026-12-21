@@ -13,7 +13,7 @@
     "time": 460,
     "timeDay": 179,
     "timeWeek": 278,
-    "timeMonth": 332,
+    "timeMonth": 335,
     "timeYear": 469,
     "dailyMinutesDown": {
       "2026-02-26": 989,
@@ -45,7 +45,7 @@
     "time": 908,
     "timeDay": 440,
     "timeWeek": 379,
-    "timeMonth": 350,
+    "timeMonth": 343,
     "timeYear": 800,
     "dailyMinutesDown": {
       "2026-03-07": 125,
@@ -75,7 +75,7 @@
     "time": 399,
     "timeDay": 205,
     "timeWeek": 340,
-    "timeMonth": 484,
+    "timeMonth": 482,
     "timeYear": 422,
     "dailyMinutesDown": {
       "2026-03-07": 125,
@@ -142,7 +142,7 @@
     "time": 476,
     "timeDay": 337,
     "timeWeek": 328,
-    "timeMonth": 313,
+    "timeMonth": 310,
     "timeYear": 481,
     "dailyMinutesDown": {
       "2026-03-06": 75,
@@ -166,7 +166,7 @@
     "time": 587,
     "timeDay": 303,
     "timeWeek": 424,
-    "timeMonth": 446,
+    "timeMonth": 436,
     "timeYear": 620,
     "dailyMinutesDown": {
       "2026-02-03": 57,
@@ -200,7 +200,7 @@
     "time": 624,
     "timeDay": 567,
     "timeWeek": 1098,
-    "timeMonth": 1000,
+    "timeMonth": 1008,
     "timeYear": 728,
     "dailyMinutesDown": {
       "2026-03-07": 30,
@@ -237,7 +237,7 @@
     "time": 589,
     "timeDay": 286,
     "timeWeek": 564,
-    "timeMonth": 526,
+    "timeMonth": 525,
     "timeYear": 626,
     "dailyMinutesDown": {
       "2026-03-06": 59,
@@ -267,7 +267,7 @@
     "time": 607,
     "timeDay": 210,
     "timeWeek": 354,
-    "timeMonth": 454,
+    "timeMonth": 457,
     "timeYear": 533,
     "dailyMinutesDown": {
       "2026-02-03": 56,
@@ -295,7 +295,7 @@
     "time": 533,
     "timeDay": 396,
     "timeWeek": 323,
-    "timeMonth": 416,
+    "timeMonth": 411,
     "timeYear": 492,
     "dailyMinutesDown": {
       "2026-03-07": 155,
@@ -317,11 +317,11 @@
     "uptimeDay": "93.97%",
     "uptimeWeek": "92.83%",
     "uptimeMonth": "98.12%",
-    "uptimeYear": "65.10%",
+    "uptimeYear": "65.13%",
     "time": 989,
     "timeDay": 337,
     "timeWeek": 465,
-    "timeMonth": 577,
+    "timeMonth": 572,
     "timeYear": 745,
     "dailyMinutesDown": {
       "2026-04-23": 55,
