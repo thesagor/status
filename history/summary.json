@@ -12,7 +12,7 @@
     "uptimeYear": "99.46%",
     "time": 460,
     "timeDay": 369,
-    "timeWeek": 324,
+    "timeWeek": 292,
     "timeMonth": 337,
     "timeYear": 470,
     "dailyMinutesDown": {
@@ -44,9 +44,9 @@
     "uptimeYear": "99.79%",
     "time": 911,
     "timeDay": 302,
-    "timeWeek": 358,
+    "timeWeek": 370,
     "timeMonth": 347,
-    "timeYear": 803,
+    "timeYear": 801,
     "dailyMinutesDown": {
       "2026-03-07": 125,
       "2026-03-06": 17,
@@ -74,7 +74,7 @@
     "uptimeYear": "90.29%",
     "time": 400,
     "timeDay": 352,
-    "timeWeek": 384,
+    "timeWeek": 359,
     "timeMonth": 493,
     "timeYear": 423,
     "dailyMinutesDown": {
@@ -141,7 +141,7 @@
     "uptimeYear": "99.88%",
     "time": 476,
     "timeDay": 279,
-    "timeWeek": 316,
+    "timeWeek": 327,
     "timeMonth": 312,
     "timeYear": 481,
     "dailyMinutesDown": {
@@ -165,7 +165,7 @@
     "uptimeYear": "99.44%",
     "time": 587,
     "timeDay": 409,
-    "timeWeek": 429,
+    "timeWeek": 441,
     "timeMonth": 451,
     "timeYear": 621,
     "dailyMinutesDown": {
@@ -199,7 +199,7 @@
     "uptimeYear": "99.73%",
     "time": 624,
     "timeDay": 749,
-    "timeWeek": 1121,
+    "timeWeek": 1173,
     "timeMonth": 1015,
     "timeYear": 728,
     "dailyMinutesDown": {
@@ -236,7 +236,7 @@
     "uptimeYear": "99.79%",
     "time": 590,
     "timeDay": 468,
-    "timeWeek": 584,
+    "timeWeek": 604,
     "timeMonth": 534,
     "timeYear": 626,
     "dailyMinutesDown": {
@@ -266,9 +266,9 @@
     "uptimeYear": "99.86%",
     "time": 608,
     "timeDay": 353,
-    "timeWeek": 372,
+    "timeWeek": 375,
     "timeMonth": 462,
-    "timeYear": 536,
+    "timeYear": 534,
     "dailyMinutesDown": {
       "2026-02-03": 56,
       "2026-02-25": 58,
@@ -294,9 +294,9 @@
     "uptimeYear": "99.86%",
     "time": 533,
     "timeDay": 365,
-    "timeWeek": 314,
+    "timeWeek": 313,
     "timeMonth": 417,
-    "timeYear": 494,
+    "timeYear": 493,
     "dailyMinutesDown": {
       "2026-03-07": 155,
       "2026-03-06": 142,
@@ -312,16 +312,16 @@
     "url": "https://gorurhaat.com",
     "icon": "https://icons.duckduckgo.com/ip3/gorurhaat.com.ico",
     "slug": "gorurhaat",
-    "status": "up",
-    "uptime": "81.12%",
-    "uptimeDay": "88.16%",
+    "status": "down",
+    "uptime": "81.14%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "93.69%",
-    "uptimeMonth": "98.32%",
-    "uptimeYear": "64.87%",
+    "uptimeMonth": "98.31%",
+    "uptimeYear": "65.10%",
     "time": 989,
-    "timeDay": 349,
-    "timeWeek": 471,
-    "timeMonth": 590,
+    "timeDay": 206,
+    "timeWeek": 456,
+    "timeMonth": 577,
     "timeYear": 745,
     "dailyMinutesDown": {
       "2026-04-23": 55,
@@ -447,7 +447,6 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
       "2026-04-24": 311,
       "2026-04-25": 72,
       "2026-04-26": 63,
@@ -475,7 +474,8 @@
       "2026-11-22": 102,
       "2026-12-15": 352,
       "2026-12-17": 114,
-      "2026-12-19": 170
+      "2026-12-19": 170,
+      "2026-12-21": 0
     }
   }
 ]
