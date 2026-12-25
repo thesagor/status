@@ -13,7 +13,7 @@
     "time": 459,
     "timeDay": 389,
     "timeWeek": 297,
-    "timeMonth": 330,
+    "timeMonth": 335,
     "timeYear": 466,
     "dailyMinutesDown": {
       "2026-02-26": 989,
@@ -75,7 +75,7 @@
     "time": 399,
     "timeDay": 361,
     "timeWeek": 300,
-    "timeMonth": 470,
+    "timeMonth": 472,
     "timeYear": 420,
     "dailyMinutesDown": {
       "2026-03-07": 125,
@@ -142,7 +142,7 @@
     "time": 475,
     "timeDay": 291,
     "timeWeek": 319,
-    "timeMonth": 312,
+    "timeMonth": 310,
     "timeYear": 481,
     "dailyMinutesDown": {
       "2026-03-06": 75,
@@ -166,7 +166,7 @@
     "time": 587,
     "timeDay": 471,
     "timeWeek": 406,
-    "timeMonth": 437,
+    "timeMonth": 442,
     "timeYear": 617,
     "dailyMinutesDown": {
       "2026-02-03": 57,
@@ -200,7 +200,7 @@
     "time": 627,
     "timeDay": 798,
     "timeWeek": 740,
-    "timeMonth": 1009,
+    "timeMonth": 1025,
     "timeYear": 730,
     "dailyMinutesDown": {
       "2026-03-07": 30,
@@ -237,7 +237,7 @@
     "time": 589,
     "timeDay": 468,
     "timeWeek": 416,
-    "timeMonth": 521,
+    "timeMonth": 528,
     "timeYear": 622,
     "dailyMinutesDown": {
       "2026-03-06": 59,
@@ -267,7 +267,7 @@
     "time": 603,
     "timeDay": 416,
     "timeWeek": 325,
-    "timeMonth": 456,
+    "timeMonth": 464,
     "timeYear": 524,
     "dailyMinutesDown": {
       "2026-02-03": 56,
@@ -295,7 +295,7 @@
     "time": 529,
     "timeDay": 351,
     "timeWeek": 388,
-    "timeMonth": 415,
+    "timeMonth": 413,
     "timeYear": 488,
     "dailyMinutesDown": {
       "2026-03-07": 155,
@@ -312,17 +312,17 @@
     "url": "https://gorurhaat.com",
     "icon": "https://icons.duckduckgo.com/ip3/gorurhaat.com.ico",
     "slug": "gorurhaat",
-    "status": "up",
+    "status": "down",
     "uptime": "81.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.45%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "97.44%",
     "uptimeMonth": "98.35%",
-    "uptimeYear": "66.23%",
-    "time": 991,
-    "timeDay": 331,
-    "timeWeek": 382,
-    "timeMonth": 545,
-    "timeYear": 748,
+    "uptimeYear": "66.25%",
+    "time": 990,
+    "timeDay": 223,
+    "timeWeek": 358,
+    "timeMonth": 514,
+    "timeYear": 746,
     "dailyMinutesDown": {
       "2026-04-23": 55,
       "2026-04-22": 1440,
@@ -471,7 +471,8 @@
       "2026-12-15": 352,
       "2026-12-17": 114,
       "2026-12-19": 170,
-      "2026-12-21": 87
+      "2026-12-21": 87,
+      "2026-12-25": 1
     }
   }
 ]
